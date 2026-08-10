@@ -1,0 +1,12 @@
+project:
+ type: website
+ output-dir: docs # cambiar carpeta donde se construye el sitio
+website:
+  title: "Reencontrarme con mi amorcito"
+  navbar: false
+
+format:
+  html:
+    theme: default
+    toc: false
+    css: styles.css

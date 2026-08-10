@@ -1,0 +1,177 @@
+
+body {
+  margin: 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      #fff5f8,
+      #ffe3ec
+    );
+
+  color: #963f5d;
+
+  font-family: Georgia, serif;
+}
+
+
+.romantic-page {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 40px 20px;
+
+  box-sizing: border-box;
+}
+
+
+h1 {
+
+  font-size: 4rem;
+
+  font-style: italic;
+
+  font-weight: normal;
+
+  margin-bottom: 20px;
+}
+
+
+.subtitle {
+
+  font-size: 1.4rem;
+
+  font-style: italic;
+
+  margin-bottom: 40px;
+}
+
+
+.countdown {
+
+  display: flex;
+
+  gap: 15px;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-bottom: 40px;
+}
+
+
+.time-card {
+
+  width: 120px;
+
+  height: 120px;
+
+  background: rgba(255,255,255,0.7);
+
+  border-radius: 25px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  box-shadow:
+    0 10px 30px rgba(150,60,90,0.15);
+}
+
+
+.time-card div {
+
+  font-size: 3rem;
+
+}
+
+
+.time-card small {
+
+  font-size: 0.8rem;
+
+  text-transform: uppercase;
+
+  margin-top: 10px;
+}
+
+
+#love-button {
+
+  border: none;
+
+  border-radius: 40px;
+
+  padding: 15px 30px;
+
+  background: #c94f72;
+
+  color: white;
+
+  font-family: Georgia, serif;
+
+  font-size: 1.1rem;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(160,50,80,0.25);
+}
+
+
+#love-button:hover {
+
+  transform: scale(1.05);
+
+}
+
+
+#love-message {
+
+  margin-top: 25px;
+
+  max-width: 600px;
+
+  font-size: 1.4rem;
+
+  font-style: italic;
+
+  min-height: 50px;
+}
+
+
+@media (max-width: 600px) {
+
+  h1 {
+    font-size: 2.8rem;
+  }
+
+  .countdown {
+    gap: 5px;
+  }
+
+  .time-card {
+    width: 75px;
+    height: 95px;
+  }
+
+  .time-card div {
+    font-size: 2rem;
+  }
+
+}

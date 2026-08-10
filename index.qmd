@@ -1,0 +1,213 @@
+---
+title: ""
+---
+
+<div class="hearts-background">
+
+<span class="floating-heart heart-1">♥</span>
+<span class="floating-heart heart-2">♥</span>
+<span class="floating-heart heart-3">♥</span>
+<span class="floating-heart heart-4">♥</span>
+<span class="floating-heart heart-5">♥</span>
+<span class="floating-heart heart-6">♥</span>
+<span class="floating-heart heart-7">♥</span>
+<span class="floating-heart heart-8">♥</span>
+
+</div>
+
+
+<div class="romantic-page">
+
+<div class="top-heart">
+♡
+</div>
+
+
+<div class="date">
+29 de agosto de 2026
+</div>
+
+
+<div class="little-line">
+───── ♡ ─────
+</div>
+
+
+<h1>
+Reencontrarme<br>
+<span>con mi amorcito</span>
+</h1>
+
+
+<p class="subtitle">
+Cada segundo falta un poquito menos...
+</p>
+
+
+<div class="countdown" id="countdown">
+
+<div class="time-card">
+<div id="days">00</div>
+<small>días</small>
+</div>
+
+<div class="colon">:</div>
+
+<div class="time-card">
+<div id="hours">00</div>
+<small>horas</small>
+</div>
+
+<div class="colon">:</div>
+
+<div class="time-card">
+<div id="minutes">00</div>
+<small>minutos</small>
+</div>
+
+<div class="colon">:</div>
+
+<div class="time-card">
+<div id="seconds">00</div>
+<small>segundos</small>
+</div>
+
+</div>
+
+
+<div class="message-area">
+
+<div class="message-heart">
+♡
+</div>
+
+<div id="love-message" class="love-message">
+Hay alguien contando los días para volver a verte...
+</div>
+
+<button id="love-button" class="love-button">
+♡ Decime algo lindo ♡
+</button>
+
+</div>
+
+
+<div class="bottom-love">
+♡ Con todo mi amor ♡
+</div>
+
+</div>
+
+
+<script>
+
+const targetDate = new Date("2026-08-29T00:00:00");
+
+
+function updateCountdown() {
+
+  const now = new Date();
+
+  const difference = targetDate - now;
+
+
+  if (difference <= 0) {
+
+    document.getElementById("countdown").style.display = "none";
+
+    document.getElementById("love-message").textContent =
+      "❤️ ¡Llegó el día de reencontrarnos! ❤️";
+
+    return;
+
+  }
+
+
+  const days = Math.floor(
+    difference / (1000 * 60 * 60 * 24)
+  );
+
+
+  const hours = Math.floor(
+    (difference / (1000 * 60 * 60)) % 24
+  );
+
+
+  const minutes = Math.floor(
+    (difference / (1000 * 60)) % 60
+  );
+
+
+  const seconds = Math.floor(
+    (difference / 1000) % 60
+  );
+
+
+  document.getElementById("days").textContent =
+    String(days).padStart(2, "0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+
+}
+
+
+updateCountdown();
+
+setInterval(updateCountdown, 1000);
+
+
+
+const messages = [
+
+  "Tengo muchas ganas de volver a verte ❤️",
+
+  "Cada día que pasa falta un poquito menos para abrazarte.",
+
+  "Hay alguien que está contando los días para reencontrarse con vos...",
+
+  "Te extraño un poquito más de lo que debería 🥺",
+
+  "Guardame un abrazo para cuando nos veamos.",
+
+  "No veo la hora de tenerte cerquita otra vez.",
+
+  "Mientras tanto, te llevo conmigo todos los días. ❤️",
+
+  "Nuestro próximo abrazo ya tiene fecha. 💕",
+
+  "Un día menos para verte. Un día menos para abrazarte.",
+
+  "Qué lindo saber que cada segundo nos acerca.",
+
+  "Te espero con muchas ganas y un montón de amor.",
+
+  "Ya falta poquito, amorcito. 💗"
+
+];
+
+
+let messageIndex = 0;
+
+
+document.getElementById("love-button")
+  .addEventListener("click", function() {
+
+    messageIndex++;
+
+    if (messageIndex >= messages.length) {
+      messageIndex = 0;
+    }
+
+    document.getElementById("love-message")
+      .textContent = messages[messageIndex];
+
+  });
+
+</script>
